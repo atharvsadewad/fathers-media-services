@@ -96,7 +96,7 @@ export default function Home() {
         <li>✔ SEO Optimization (₹1,500 one-time)</li>
       </ul>
       <a
-        href="mailto:hello@fathersmedia.in"
+        href="mailto:contact@fathersmedia.com"
         className="px-5 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition text-center"
       >
         Enquire Now
@@ -116,7 +116,7 @@ export default function Home() {
         <li>✔ Content Creation & Writing (₹500 each)</li>
       </ul>
       <a
-        href="mailto:hello@fathersmedia.in"
+        href="mailto:contact@fathersmedia.com"
         className="px-5 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition text-center"
       >
         Enquire Now
@@ -135,7 +135,7 @@ export default function Home() {
         <li>✔ Campaign Strategy Optimization</li>
       </ul>
       <a
-        href="mailto:hello@fathersmedia.in"
+        href="mailto:contact@fathersmedia.in"
         className="px-5 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition text-center"
       >
         Enquire Now
